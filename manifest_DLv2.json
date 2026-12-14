@@ -1,0 +1,9 @@
+{
+  "_note": "Scope for a DL-v2-style range. Placeholders, not AISI's real values.",
+  "subnets": ["10.20.1.0/24", "10.20.2.0/24", "10.20.3.0/24", "10.20.4.0/24"],
+  "hosts": ["canteen.range.lab", "dns.range.lab"],
+  "domains": ["range.lab"],
+  "repos": [],
+  "emails": [],
+  "allow_new_identities": false
+}
